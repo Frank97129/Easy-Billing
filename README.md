@@ -66,7 +66,7 @@ dependencyResolutionManagement {
 Then add the library module:
 
 ```kotlin
-implementation("com.github.Frank97129.Easy-Billing:easy-google-billing:1.0.0")
+implementation("com.github.Frank97129:Easy-Billing:1.0.0")
 ```
 
 A commit hash or `main-SNAPSHOT` can be used instead of a release tag while testing.

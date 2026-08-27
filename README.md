@@ -45,13 +45,13 @@ repositories {
 }
 
 dependencies {
-    implementation("com.easy.billing:easy-google-billing:1.0.0")
+    implementation("com.easy.billing:easy-google-billing:1.0.1")
 }
 ```
 
 ## JitPack
 
-After pushing a tag such as `1.0.0`, add JitPack to the consuming project:
+After pushing a tag such as `1.0.1`, add JitPack to the consuming project:
 
 ```kotlin
 dependencyResolutionManagement {
@@ -66,7 +66,7 @@ dependencyResolutionManagement {
 Then add the library module:
 
 ```kotlin
-implementation("com.github.Frank97129:Easy-Billing:1.0.0")
+implementation("com.github.Frank97129:Easy-Billing:1.0.1")
 ```
 
 A commit hash or `main-SNAPSHOT` can be used instead of a release tag while testing.

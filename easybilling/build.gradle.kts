@@ -41,7 +41,7 @@ android {
 }
 
 dependencies {
-    implementation(libs.google.play.billing.ktx)
+    api(libs.google.play.billing.ktx)
     implementation(libs.androidx.lifecycle.process)
     api(libs.kotlinx.coroutines.android)
 }
@@ -59,7 +59,7 @@ afterEvaluate {
                     "com.easy.billing"
                 }
                 artifactId = "easy-google-billing"
-                version = System.getenv("VERSION") ?: "1.0.0"
+                version = System.getenv("VERSION") ?: "1.0.1"
             }
         }
     }
